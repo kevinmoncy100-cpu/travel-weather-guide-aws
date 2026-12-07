@@ -1,0 +1,234 @@
+/* ===== 1. CORE LAYOUT & NAVIGATION ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: lightblue;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: lightgreen;
+    text-align: center;
+    z-index: 1000;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: blue;
+}
+
+.body {
+    position: relative;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding-left: 30px;
+    padding-top: 100px;
+    padding-bottom: 0px;
+}
+
+
+/* Home Page Background Image */
+
+.bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: -1;
+}
+
+h1 {
+    margin: 0;
+}
+
+.body h1 {
+    color: green;
+    font-size: 40px;
+    position: absolute;
+    top: 120px;
+    left: 60px;
+}
+
+.home-btn {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    top: 300px;
+    left: 60px;
+}
+
+
+/* ===== 2. LOGIN & SIGN-IN BOX STYLES ===== */
+
+
+/* This section handles your Login and Registration forms */
+
+.login-box {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.sigin-box {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-box button {
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+    margin: 8px;
+    position: static;
+}
+
+.text {
+    text-align: center;
+    font-size: 30px;
+}
+
+
+/* ===== 3. CALCULATOR & MODAL STYLES ===== */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: black;
+    opacity: 0.9;
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.calculator-box {
+    background: darkslategrey;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 0;
+    right: 10px;
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.calculator form input {
+    border: 0;
+    outline: 0;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    box-shadow: -5px -5px 10px grey, 5px 5px 10px black;
+    background: transparent;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+}
+
+form .display {
+    display: flex;
+    justify-content: flex-end;
+    margin: 10px 0;
+}
+
+form .display input {
+    text-align: right;
+    flex: 1;
+    font-size: 30px;
+    box-shadow: none;
+    color: white;
+}
+
+form input.equal {
+    width: 110px;
+}
+
+form input.operator {
+    color: aquamarine;
+}
+
+
+/* ===== 4. ADMIN DASHBOARD SPECIFIC STYLES ===== */
+
+
+/* Layout for the search and counter area */
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#search {
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+
+/* Table styling */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    color: black;
+}
+
+th {
+    background: #222;
+    color: white;
+}
+
+
+/* The dropdown menu in the Actions column */
+
+.action-select {
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid #555;
+    background-color: #f9f9f9;
+}

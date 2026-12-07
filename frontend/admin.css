@@ -1,0 +1,70 @@
+/* ===== ADMIN DASHBOARD ===== */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: lightblue;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: lightgreen;
+    text-align: center;
+    z-index: 1000;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: blue;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#search {
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+    color: black;
+}
+
+th {
+    background: #222;
+    color: white;
+}
+
+.action-select {
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    border: 1px solid #555;
+    background-color: #f9f9f9;
+}

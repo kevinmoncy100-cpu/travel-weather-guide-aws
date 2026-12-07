@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sign Up Page</title>
+    <link rel="stylesheet" href="logsign.css">
+</head>
+
+<body>
+    <div class="navbar">
+        <a href="home3.html">Home</a>
+    </div>
+
+    <div class="body">
+        <div class="sigin-box">
+            <h2>Registration Form</h2>
+
+            <form onsubmit="return validateForm()">
+
+                User ID:
+                <input type="text" placeholder="enter username" id="userid"><br>
+                <span id="uidError" style="color:red;"></span><br><br> Password:
+                <input type="password" id="password" placeholder="enter password"><br>
+                <span id="passError" style="color:red;"></span><br><br> Name:
+                <input type="text" id="name"><br>
+                <span id="nameError" style="color:red;"></span><br><br> Gender:
+                <input type="radio" name="gender" value="male"> Male
+                <input type="radio" name="gender" value="female"> Female<br>
+                <span id="genderError" style="color:red;"></span><br><br> Country:
+                <select id="country">
+                    <option value="">--Select Country--</option>
+                    <option>India</option>
+                    <option>USA</option>
+                    <option>UK</option>
+                </select><br>
+                <span id="countryError" style="color:red;"></span><br><br> Language:
+                <input type="checkbox" name="language" value="english"> English
+                <input type="checkbox" name="language" value="nonenglish"> Non-English<br>
+                <span id="languageError" style="color:red;"></span><br><br> Email:
+                <input type="text" id="email"><br>
+                <span id="emailError" style="color:red;"></span><br><br>
+
+                <input type="submit" value="Submit">
+
+            </form>
+        </div>
+    </div>
+
+    <script src="sigin.js"></script>
+
+</body>
+
+</html>

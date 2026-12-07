@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+    font-family: 'DM Sans', sans-serif;
+    color: white;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: black;
+    text-align: center;
+    z-index: 1000;
+    border-bottom: 1px solid gray;
+}
+
+.navbar a {
+    display: inline-block;
+    color: orange;
+    text-decoration: none;
+    padding: 14px 20px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: gold;
+}
+
+.login-box,
+.sigin-box {
+    width: 340px;
+    margin: 120px auto;
+    padding: 36px 40px;
+    background: black;
+    border: 1px solid orange;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(255, 165, 0, 0.2);
+}
+
+.login-box input,
+.sigin-box input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid gray;
+    background: #111;
+    color: white;
+    outline: none;
+}
+
+.login-box button,
+.sigin-box button {
+    background-color: orange;
+    color: black;
+    cursor: pointer;
+    margin: 8px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.login-box button:hover,
+.sigin-box button:hover {
+    background-color: gold;
+}
+
+#msg {
+    margin-top: 10px;
+    font-size: 14px;
+    color: orange;
+}

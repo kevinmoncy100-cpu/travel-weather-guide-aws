@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8"><meta charset="UTF-8">
+    <title>TripForecast</title>
+    <link rel="stylesheet" href="home3style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">🌍 TripForecast</div>
+        <div class="nav-links">
+            <a href="home3.html">Home</a>
+            <a href="#about">About us</a>
+            <a href="#about">Contact</a>
+        </div>
+        <div class="nav-btns">
+            <a href="login.html" class="btn-login">Log in</a>
+            <a href="sigin.html" class="btn-signup">Sign up</a>
+        </div>
+
+    </div>
+
+    <div class="hero">
+        <img src="travel.jpg" class="hero-img">
+        <div class="hero-dark"></div>
+        <div class="circles">
+            <div class="circle" style="background-image: url('ladakh.jpg')"></div>
+            <div class="circle" style="background-image: url('amritsar.jpg')"></div>
+            <div class="circle" style="background-image: url('kerala.jpg')"></div>
+        </div>
+
+        <div class="hero-text">
+            <h1>Travel Beyond<br><span>Boundaries</span></h1>
+        </div>
+        <div class="search-box">
+
+            <input type="text" id="destination" class="search-select" placeholder="Enter City Name (e.g., Kochi)">
+            <div class="line"></div>
+            <input type="date" id="travel-date" class="search-date">
+            <button class="search-btn" onclick="searchTrip()">▶</button>
+        </div>
+        <div id="weather-result" class="weather-result"></div>
+    </div>
+
+    <div class="dest-section">
+        <div class="dest-cards">
+            <div class="card">
+                <img src="kerala.jpg" onclick="openImage(this)">
+                <div class="card-name">Kerala <span>★★★★★</span></div>
+                <p>God's Own Country — backwaters, lush hills and serene beaches.</p>
+            </div>
+
+            <div class="card">
+                <img src="rajasthan.jpg" onclick="openImage(this)">
+                <div class="card-name">Rajasthan <span>★★★★★</span></div>
+                <p>Land of kings — forts, golden deserts and vibrant culture.</p>
+            </div>
+
+            <div class="card">
+                <img src="ladakh.jpg" onclick="openImage(this)">
+                <div class="card-name">Ladakh <span>★★★★★</span></div>
+                <p>High-altitude lakes, monasteries and dramatic mountain views.</p>
+            </div>
+
+        </div>
+
+        <div class="dest-info">
+
+            <h2>Incredible<br>India</h2>
+            <p>
+                From snow-capped Himalayas to tropical backwaters, ancient temples to golden deserts — India has it all.
+            </p>
+
+            <div class="stats">
+                <p>50+ Destinations*</p>
+                <p>200+ Hotels</p>
+                <p>200k Tourists</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="south-section">
+        <h2 class="south-title"> Explore India ───────────→</h2>
+        <div class="south-grid">
+            <div class="south-main">
+                <img src="coorg.jpg" onclick="openImage(this)">
+                <div class="south-label"></div>
+            </div>
+            <div class="south-thumbs">
+                <div class="thumb">
+                    <img src="kashmir.jpg" onclick="openImage(this)">
+                    <span>Kashmir</span>
+                </div>
+
+                <div class="thumb">
+                    <img src="kerala3.jpg" onclick="openImage(this)">
+                    <span>Kerala</span>
+                </div>
+
+                <div class="thumb">
+                    <img src="gokarna.jpg" onclick="openImage(this)">
+                    <span>Gokarna</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-section" id="about">
+        <h2>About</h2>
+        <p>
+            Welcome to <b>TripForecast</b> — your smart travel assistant that helps you check if the weather is perfect for your trip.
+        </p>
+
+    </div>
+    <div id="imagePopup" class="image-popup" onclick="closeImage()">
+        <span class="close-btn">&times;</span>
+        <img id="popupImg">
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
